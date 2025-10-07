@@ -10,4 +10,15 @@ pytest ./3_maximum_number_of_words/test.py
 
 
 def get_max_number_of_words_from_sentences(sentences: list[str]) -> int:
-    """Пишите ваш код здесь."""
+    if not sentences:
+        return 0
+
+    max_words: int = 0
+    sentence: str
+    for sentence in sentences:
+        words = sentence.strip().split()
+        word_count: int = len(words)
+        if word_count > max_words:
+            max_words = word_count
+
+    return max_words

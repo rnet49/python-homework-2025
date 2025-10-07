@@ -1,3 +1,7 @@
 # Тут я реализовал функцию, необходимую для выполнения задания
 def add(a: int, b: int) -> int:
     return a + b
+
+
+def minus(a: int, b: int) -> int:
+    return a * b
