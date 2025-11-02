@@ -21,6 +21,7 @@ dependencies = [
     "PyYAML==6.0.1",
     "ruff==0.6.5",
     "setuptools==74.1.2",
+    "timedelta>=2020.12.3",
     "typing_extensions==4.7.1",
     "virtualenv==20.24.5",
 ]

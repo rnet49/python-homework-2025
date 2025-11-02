@@ -7,7 +7,7 @@ def retry(count: int, delay, handled_exceptions: tuple = (Exception,)):
 
     def decorator(func):
         def wrapper(*args, **kwargs):
-            attempts = count
+            attempts: int = count
             while attempts > 0:
                 try:
                     return func(*args, **kwargs)
@@ -16,6 +16,7 @@ def retry(count: int, delay, handled_exceptions: tuple = (Exception,)):
                     if attempts == 0:
                         raise
                     time.sleep(delay.total_seconds())
+
         return wrapper
 
     return decorator

@@ -8,7 +8,7 @@ def zero(op=None):
 
 def one(op=None):
     """Функция для числа 1."""
-    return 1if op is None else op(1)
+    return 1 if op is None else op(1)
 
 
 def two(op=None):
@@ -55,9 +55,11 @@ def plus(y):
     """Функция для операции сложения."""
     return lambda x: x + y
 
+
 def minus(y):
     """Функция для операции вычитания."""
     return lambda x: x - y
+
 
 def times(y):
     """Функция для операции умножения."""
