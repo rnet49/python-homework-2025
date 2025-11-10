@@ -1,5 +1,5 @@
 version = 1
-revision = 2
+revision = 3
 requires-python = "==3.12.10"
 
 [[package]]
@@ -244,6 +244,7 @@ dependencies = [
     { name = "pyyaml" },
     { name = "ruff" },
     { name = "setuptools" },
+    { name = "timedelta" },
     { name = "typing-extensions" },
     { name = "virtualenv" },
 ]
@@ -277,10 +278,17 @@ requires-dist = [
     { name = "ruff", specifier = "==0.6.5" },
     { name = "ruff", marker = "extra == 'dev'", specifier = "==0.6.5" },
     { name = "setuptools", specifier = "==74.1.2" },
+    { name = "timedelta", specifier = ">=2020.12.3" },
     { name = "typing-extensions", specifier = "==4.7.1" },
     { name = "virtualenv", specifier = "==20.24.5" },
 ]
 provides-extras = ["dev"]
+
+[[package]]
+name = "timedelta"
+version = "2020.12.3"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/e7/13/de3fa1eb076ff851805b498a60e212e2d8db44d364f49addfc272d25a544/timedelta-2020.12.3.tar.gz", hash = "sha256:41c28b314de9cb6e4c95fcc9f4e3ecee435f2fc821a079cd9243be4783ac4cf4", size = 1556, upload-time = "2020-12-03T20:41:49.123Z" }
 
 [[package]]
 name = "typing-extensions"

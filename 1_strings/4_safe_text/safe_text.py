@@ -22,4 +22,32 @@ def recover_article() -> str:
     wrong_article = get_wrong_article()
 
     # Ваш код ниже, возвращайте уже отредактированный текст!
-    return wrong_article
+    sentences: list[str] = wrong_article.split(".\n")
+    print(sentences)
+
+    restored_sentences = []
+
+    sentence: str
+    for sentence in sentences:
+        if not sentence:
+            continue
+
+        excl_count: int = 0
+        i: int = len(sentence) - 1
+        while i >= 0 and sentence[i] == "!":
+            excl_count += 1
+            i -= 1
+
+        core_sentence: str = sentence[: len(sentence) - excl_count]
+
+        reversed_sentence: str = core_sentence[::-1]
+
+        restored: str = reversed_sentence.lower().replace("woof-woof", "cat")
+
+        restored = restored[0].upper() + restored[1:]
+
+        restored_sentences.append(restored)
+
+    restored_article: str = ".\n".join(restored_sentences) + ".\n"
+
+    return restored_article

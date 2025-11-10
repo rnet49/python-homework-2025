@@ -1,71 +1,71 @@
 """Реализуйте необходимые функции ниже."""
 
 
-def zero():
+def zero(op=None):
     """Функция для числа 0."""
-    pass  # TODO: реализовать
+    return 0 if op is None else op(0)
 
 
-def one():
+def one(op=None):
     """Функция для числа 1."""
-    pass  # TODO: реализовать
+    return 1 if op is None else op(1)
 
 
-def two():
+def two(op=None):
     """Функция для числа 2."""
-    pass  # TODO: реализовать
+    return 2 if op is None else op(2)
 
 
-def three():
+def three(op=None):
     """Функция для числа 3."""
-    pass  # TODO: реализовать
+    return 3 if op is None else op(3)
 
 
-def four():
+def four(op=None):
     """Функция для числа 4."""
-    pass  # TODO: реализовать
+    return 4 if op is None else op(4)
 
 
-def five():
+def five(op=None):
     """Функция для числа 5."""
-    pass  # TODO: реализовать
+    return 5 if op is None else op(5)
 
 
-def six():
+def six(op=None):
     """Функция для числа 6."""
-    pass  # TODO: реализовать
+    return 6 if op is None else op(6)
 
 
-def seven():
+def seven(op=None):
     """Функция для числа 7."""
-    pass  # TODO: реализовать
+    return 7 if op is None else op(7)
 
 
-def eight():
+def eight(op=None):
     """Функция для числа 8."""
-    pass  # TODO: реализовать
+    return 8 if op is None else op(8)
 
 
-def nine():
+def nine(op=None):
     """Функция для числа 9."""
-    pass  # TODO: реализовать
+    return 9 if op is None else op(9)
 
 
-def plus():
+def plus(y):
     """Функция для операции сложения."""
-    pass  # TODO: реализовать
+    return lambda x: x + y
 
 
-def minus():
+def minus(y):
     """Функция для операции вычитания."""
-    pass  # TODO: реализовать
+    return lambda x: x - y
 
 
-def times():
+def times(y):
     """Функция для операции умножения."""
-    pass  # TODO: реализовать
+    return lambda x: x * y
 
 
-def divided_by():
+def divided_by(y):
     """Функция для операции деления."""
-    pass  # TODO: реализовать
+    return lambda x: x // y if y != 0 else None
